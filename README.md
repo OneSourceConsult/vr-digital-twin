@@ -122,10 +122,3 @@ ProjectSettings/        # Unity project config (do not hand-edit YAML unless you
 - `Library/`, `Temp/`, `Obj/`, `Build/`, and user-specific editor state are excluded via
   `.gitignore` — if Unity regenerates something under those paths, it's expected to be untracked.
 
-## 8. Known gaps / things to confirm with the team
-
-- No `README`/onboarding doc previously existed beyond a one-line title — this manual is a first
-  pass based on repo structure as of 2026-07-22; validate the backend API base URL, Mapbox token,
-  and broker addresses with a project lead, since none are committed to source control.
-- `test_record.vrs` at the repo root is a Meta/Quest sensor-recording file (used for MR/passthrough
-  replay/testing) — confirm with the team whether it's still needed or can be removed.
